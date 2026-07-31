@@ -7,12 +7,17 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "@scalekit-sdk/node": "^2.2.2",
+    "@scalekit-sdk/node": "^2.11.0",
     "dotenv": "^16.4.5",
     "express": "^4.21.0",
     "express-session": "^1.18.0",
     "passport": "^0.7.0",
     "passport-local": "^1.0.0",
     "uuid": "^10.0.0"
+  },
+  "overrides": {
+    "axios": "1.19.0",
+    "follow-redirects": "1.16.0",
+    "path-to-regexp": "0.1.13"
   }
 }
