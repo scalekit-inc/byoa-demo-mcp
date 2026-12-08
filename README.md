@@ -56,8 +56,8 @@ B2B Todo App (serves CRUD responses)
 ### 1. Clone the repo
 
 ```bash
-git clone <your-repo-url>
-cd "FastMCP BYOA Demo"
+git clone https://github.com/scalekit-inc/byoa-demo-mcp.git
+cd byoa-demo-mcp
 ```
 
 ### 2. Install Python dependencies
